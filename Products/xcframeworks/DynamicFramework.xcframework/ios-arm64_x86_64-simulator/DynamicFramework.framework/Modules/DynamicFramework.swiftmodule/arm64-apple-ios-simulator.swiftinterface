@@ -1,10 +1,14 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 5.3 (swiftlang-1200.0.29.2 clang-1200.0.30.1)
-// swift-module-flags: -target arm64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -module-name DynamicFramework
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name DynamicFramework
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
 import Foundation
 import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
 final public class DynamicFramework {
   public init()
-  final public func sum(_ first: Swift.Int, second: Swift.Int) -> Swift.Int
+  final public func sum(_ first: Swift::Int, second: Swift::Int) -> Swift::Int
   @objc deinit
 }

@@ -1,0 +1,107 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "DynamicFramework",
+    "printedName": "DynamicFramework",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DynamicFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DynamicFramework",
+        "printedName": "DynamicFramework",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DynamicFramework",
+                "printedName": "DynamicFramework.DynamicFramework",
+                "usr": "s:16DynamicFrameworkAAC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16DynamicFrameworkAACABycfc",
+            "mangledName": "$s16DynamicFrameworkAACABycfc",
+            "moduleName": "DynamicFramework",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "sum",
+            "printedName": "sum(_:second:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16DynamicFrameworkAAC3sum_6secondS2i_SitF",
+            "mangledName": "$s16DynamicFrameworkAAC3sum_6secondS2i_SitF",
+            "moduleName": "DynamicFramework",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:16DynamicFrameworkAAC",
+        "mangledName": "$s16DynamicFrameworkAAC",
+        "moduleName": "DynamicFramework",
+        "declAttributes": [
+          "AccessControl",
+          "Final"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}

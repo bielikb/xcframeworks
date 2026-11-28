@@ -10,55 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		J86IxshL3dAKKRivsc1fCnUFHy0=
+		WINJf56/GoaxOvryvMPJCHguHGQ=
+		</data>
+		<key>Modules/DynamicFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
+		<data>
+		+R27yuefKwauzFDVXua4+qrn13w=
+		</data>
+		<key>Modules/DynamicFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
+		<data>
+		9D6U9kn99N4uptxZkLbLhakOZxM=
 		</data>
 		<key>Modules/DynamicFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		NYEwf7Wa8pJ+vM+6L5DUuZFGHRk=
+		dVbcUlE1zjfKwp9UeiZ8O30aH0k=
 		</data>
 		<key>Modules/DynamicFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		zjQ+TnJL2q5iMt+NwRjRkxqsIyI=
+		9D6U9kn99N4uptxZkLbLhakOZxM=
 		</data>
 		<key>Modules/DynamicFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		telckKINAnmT9ZjQAl0lyfi4rtM=
+		/Du1nBVAl3Fpm7R5hHrZuvSWSek=
 		</data>
-		<key>Modules/DynamicFramework.swiftmodule/arm64.swiftdoc</key>
+		<key>Modules/DynamicFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		NYEwf7Wa8pJ+vM+6L5DUuZFGHRk=
+		+R27yuefKwauzFDVXua4+qrn13w=
 		</data>
-		<key>Modules/DynamicFramework.swiftmodule/arm64.swiftinterface</key>
+		<key>Modules/DynamicFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		zjQ+TnJL2q5iMt+NwRjRkxqsIyI=
-		</data>
-		<key>Modules/DynamicFramework.swiftmodule/arm64.swiftmodule</key>
-		<data>
-		telckKINAnmT9ZjQAl0lyfi4rtM=
+		g5GUqL5qKUYcKq1c3gGXY7pJ3X0=
 		</data>
 		<key>Modules/DynamicFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		RgXgSUKpRRqVb01IYN1qjTckfV4=
+		KgddwAWXpsjo8ceIHVsdu/3yOsY=
 		</data>
 		<key>Modules/DynamicFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ZXMxw3BsFHR3IdHXrj5aEDWlWqc=
+		g5GUqL5qKUYcKq1c3gGXY7pJ3X0=
 		</data>
 		<key>Modules/DynamicFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		9zFFTWYdMvrQJpkJ/PX8ddIV78Y=
-		</data>
-		<key>Modules/DynamicFramework.swiftmodule/x86_64.swiftdoc</key>
-		<data>
-		RgXgSUKpRRqVb01IYN1qjTckfV4=
-		</data>
-		<key>Modules/DynamicFramework.swiftmodule/x86_64.swiftinterface</key>
-		<data>
-		ZXMxw3BsFHR3IdHXrj5aEDWlWqc=
-		</data>
-		<key>Modules/DynamicFramework.swiftmodule/x86_64.swiftmodule</key>
-		<data>
-		9zFFTWYdMvrQJpkJ/PX8ddIV78Y=
+		yUTLTXZ2Lbc9WrNB5LIBFX6tQnk=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -70,88 +62,74 @@
 			kYU6+m9s6QFY6M1YDesRKN6NAup/9T9eAwV0E38sYhQ=
 			</data>
 		</dict>
+		<key>Modules/DynamicFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			WkBrlY6/SD9eaPDojGVOnE+v/GaNlJFvg2HQFr2TCLU=
+			</data>
+		</dict>
+		<key>Modules/DynamicFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			9uLQg64ob3nFMLCFb9vsP7a0ZtIzGQrugWlSMoyrkNc=
+			</data>
+		</dict>
 		<key>Modules/DynamicFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wugJewTANbdhZPRQNFaKx+/0Z6Y6WZc48LWVQnvjSZU=
+			WbvHKr7MJZrINw3bivZ6gIBAXZ1Mlt1xy4+RDjUZmWA=
 			</data>
 		</dict>
 		<key>Modules/DynamicFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l9UoNidusLyzIyGRSNvUHYuT7CjnOWDWavPG8iY1mfw=
+			9uLQg64ob3nFMLCFb9vsP7a0ZtIzGQrugWlSMoyrkNc=
 			</data>
 		</dict>
 		<key>Modules/DynamicFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iiao9L/b1UtBK/7GPCEJo6UZgdOv3VIv/171PKGcZww=
+			e8ogQrCywhngOBuY4sXdIUCFbvDX+3+znUpF2wehF1U=
 			</data>
 		</dict>
-		<key>Modules/DynamicFramework.swiftmodule/arm64.swiftdoc</key>
+		<key>Modules/DynamicFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wugJewTANbdhZPRQNFaKx+/0Z6Y6WZc48LWVQnvjSZU=
+			WkBrlY6/SD9eaPDojGVOnE+v/GaNlJFvg2HQFr2TCLU=
 			</data>
 		</dict>
-		<key>Modules/DynamicFramework.swiftmodule/arm64.swiftinterface</key>
+		<key>Modules/DynamicFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l9UoNidusLyzIyGRSNvUHYuT7CjnOWDWavPG8iY1mfw=
-			</data>
-		</dict>
-		<key>Modules/DynamicFramework.swiftmodule/arm64.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			iiao9L/b1UtBK/7GPCEJo6UZgdOv3VIv/171PKGcZww=
+			ZNcrIJzCGlcnC5kKjFmpGytOO9jJRT3sqSecUfqGsUI=
 			</data>
 		</dict>
 		<key>Modules/DynamicFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kCxHiWGikyGhDP5G/oSE/n9nEEO8GnkRQt1Daf80LbA=
+			KEhRZXdJAqik4m8QmH7C0MrjKicIIwflnnKHwuc26ss=
 			</data>
 		</dict>
 		<key>Modules/DynamicFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZBgSB40ZH/U1I+X2lVSRlFlq8s/U2GWso7cnlYlQGys=
+			ZNcrIJzCGlcnC5kKjFmpGytOO9jJRT3sqSecUfqGsUI=
 			</data>
 		</dict>
 		<key>Modules/DynamicFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+8N0ArFOx7ZUqz48ZS2slOnaIySX/gWWv4uXofZd8qw=
-			</data>
-		</dict>
-		<key>Modules/DynamicFramework.swiftmodule/x86_64.swiftdoc</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			kCxHiWGikyGhDP5G/oSE/n9nEEO8GnkRQt1Daf80LbA=
-			</data>
-		</dict>
-		<key>Modules/DynamicFramework.swiftmodule/x86_64.swiftinterface</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ZBgSB40ZH/U1I+X2lVSRlFlq8s/U2GWso7cnlYlQGys=
-			</data>
-		</dict>
-		<key>Modules/DynamicFramework.swiftmodule/x86_64.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			+8N0ArFOx7ZUqz48ZS2slOnaIySX/gWWv4uXofZd8qw=
+			LqiFcqgIjeL/RFwTu6VZAcOIxlCC0Y+zP33APfkxISU=
 			</data>
 		</dict>
 	</dict>

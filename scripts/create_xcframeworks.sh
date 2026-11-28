@@ -1,4 +1,5 @@
-#! /bin/sh -e
+#!/bin/bash
+set -eo pipefail
 # This script demonstrates archive and create action on frameworks and libraries
 #
 # @author Boris Bielik
@@ -33,8 +34,17 @@ function archive {
     -scheme ${1} \
     -destination "${2}" \
     -archivePath "${3}" \
+    -derivedDataPath "${OUTPUT_DIR_PATH}/DerivedData" \
     SKIP_INSTALL=NO \
     BUILD_LIBRARY_FOR_DISTRIBUTION=YES | xcpretty
+
+    # Static libraries: archive doesn't contain the .swiftmodule (public interface), so clients can't `import` the library.
+    # Copy it next to the .a - `xcodebuild -create-xcframework -library` picks it up from there.
+    # Has to happen right after each archive, the next archive wipes the ArchiveIntermediates folder.
+    local LIBRARY_DIR="${3}.xcarchive/Products/usr/local/lib"
+    if [[ -d "${LIBRARY_DIR}" ]] && ls "${LIBRARY_DIR}"/*.a > /dev/null 2>&1; then
+      cp -R "${OUTPUT_DIR_PATH}"/DerivedData/Build/Intermediates.noindex/ArchiveIntermediates/${1}/BuildProductsPath/*/${1}.swiftmodule "${LIBRARY_DIR}/"
+    fi
 }
 
 # Builds archive for iOS simulator & device

@@ -5,6 +5,7 @@ lane :export_xcframework do
     workspace: 'XCFrameworks.xcworkspace',
     scheme: 'DynamicFramework',
     destinations: ['iOS', 'maccatalyst'],
+    enable_bitcode: false,
     xcframework_output_directory: 'Products/xcframeworks'
   )
 end

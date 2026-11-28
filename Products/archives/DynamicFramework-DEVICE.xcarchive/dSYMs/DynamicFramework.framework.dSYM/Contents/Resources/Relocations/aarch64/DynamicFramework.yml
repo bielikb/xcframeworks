@@ -1,0 +1,18 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/borisbielik/Developer/own/xcframeworks/Products/DerivedData/Build/Intermediates.noindex/ArchiveIntermediates/DynamicFramework/InstallationBuildProductsLocation/Library/Frameworks/DynamicFramework.framework/DynamicFramework'
+relocations:
+  - { offset: 0x2A01C, size: 0x8, addend: 0x0, symName: _DynamicFrameworkVersionString, symObjAddr: 0x0, symBinAddr: 0x4FA0, symSize: 0x0 }
+  - { offset: 0x2A053, size: 0x8, addend: 0x0, symName: _DynamicFrameworkVersionNumber, symObjAddr: 0x40, symBinAddr: 0x4FE0, symSize: 0x0 }
+  - { offset: 0x2A091, size: 0x8, addend: 0x0, symName: '_$s16DynamicFrameworkAACABycfC', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0x10 }
+  - { offset: 0x2A12E, size: 0x8, addend: 0x0, symName: '_$s16DynamicFrameworkAACMa', symObjAddr: 0x40, symBinAddr: 0x4038, symSize: 0x20 }
+  - { offset: 0x2A14E, size: 0x8, addend: 0x0, symName: '_$s16DynamicFrameworkAACABycfC', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0x10 }
+  - { offset: 0x2A162, size: 0x8, addend: 0x0, symName: '_$s16DynamicFrameworkAACABycfc', symObjAddr: 0x10, symBinAddr: 0x4010, symSize: 0x8 }
+  - { offset: 0x2A1A5, size: 0x8, addend: 0x0, symName: '_$s16DynamicFrameworkAAC3sum_6secondS2i_SitF', symObjAddr: 0x18, symBinAddr: 0x4018, symSize: 0x10 }
+  - { offset: 0x2A216, size: 0x8, addend: 0x0, symName: '_$s16DynamicFrameworkAACfD', symObjAddr: 0x30, symBinAddr: 0x4028, symSize: 0x10 }
+  - { offset: 0x2A2D8, size: 0x8, addend: 0x0, symName: ___swift_memcpy0_1, symObjAddr: 0x10, symBinAddr: 0x406C, symSize: 0x4 }
+  - { offset: 0x2A2EC, size: 0x8, addend: 0x0, symName: ___swift_noop_void_return, symObjAddr: 0x14, symBinAddr: 0x4070, symSize: 0x4 }
+  - { offset: 0x2A300, size: 0x8, addend: 0x0, symName: '_$s7PackageAAVwet', symObjAddr: 0x18, symBinAddr: 0x4074, symSize: 0x50 }
+  - { offset: 0x2A314, size: 0x8, addend: 0x0, symName: '_$s7PackageAAVwst', symObjAddr: 0x68, symBinAddr: 0x40C4, symSize: 0x7C }
+  - { offset: 0x2A328, size: 0x8, addend: 0x0, symName: '_$s7PackageAAVMa', symObjAddr: 0xE4, symBinAddr: 0x4140, symSize: 0x10 }
+...
